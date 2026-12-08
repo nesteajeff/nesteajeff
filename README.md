@@ -1,4 +1,4 @@
-Hi, I'm Jeffrey, a 5th year CS student @ UWaterloo!
+Hi, I'm Jeffrey, UWaterloo CS Alumni.
 
 🌐 Portfolio: https://www.jeffreypeng.com
 
