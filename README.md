@@ -1,4 +1,4 @@
-Hi, I'm Jeffrey, UWaterloo CS Alumni.
+Hi, I'm Jeffrey, a UWaterloo CS Alum!
 
 🌐 Portfolio: https://www.jeffreypeng.com
 
